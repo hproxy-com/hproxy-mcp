@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "description": "Free proxy list, live proxy checker and IP lookup for AI agents. No key, nothing to install.",
+  "description": "Buy residential, ISP and mobile proxies from AI agents, plus a free proxy list and proxy checker.",
   "name": "com.hproxy/mcp",
   "packages": [
     {
@@ -24,6 +24,6 @@
     "url": "https://github.com/hproxy-com/hproxy-mcp"
   },
   "title": "HProxy",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "websiteUrl": "https://hproxy.com/proxies-for-ai-agents"
 }
